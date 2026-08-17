@@ -1,0 +1,21 @@
+{
+  "name": "mpp-proxy-authed-service",
+  "private": true,
+  "version": "0.1.0",
+  "description": "MPP-paywalled proxy in front of a traditionally bearer-token-authed API, exploring how a client supplies both a payment credential and an auth token when both want the Authorization header.",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/run.ts",
+    "demo": "tsx src/client/demo.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "mppx": "^0.8.17",
+    "urlpattern-polyfill": "^10.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
